@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- `trackServerVital`, `trackServerVitalsBatch` and `createWebVitalsReporter` sent no `eventId` and
+  no `timestamp`, both required by `/api/collect/vitals` and `/api/collect/vitals/batch`, so the
+  API rejected every Web Vital with HTTP 400. Each vital now carries a new `eventId` and the time
+  it is sent.
+- The same functions sent `url` and `path` as given, so a vital with a relative `url`, or without
+  a `url` or a `path`, was rejected too. `url` is now made absolute the way `trackServerEvent`
+  does, and a missing `path` is taken from the `url`, else `/`.
+
 ## [3.0.4] - 2026-11-28
 
 ### Changed

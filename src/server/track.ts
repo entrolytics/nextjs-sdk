@@ -81,7 +81,7 @@ function extractRequestMetadata(request?: NextRequest | Request): RequestMetadat
   };
 }
 
-function toAbsoluteUrl(
+export function toAbsoluteUrl(
   rawUrl: string,
   request?: NextRequest | Request,
   fallbackHost = 'server',

@@ -6,7 +6,8 @@ import type { NavigationType, VitalRating, VitalType } from '@entrolytics/shared
  */
 
 import { detectDeployment } from './deployment';
-import { resolveSessionVisitorIds } from './identity';
+import { generateUuid, resolveSessionVisitorIds } from './identity';
+import { toAbsoluteUrl } from './track';
 
 // Declare process for environments where it exists
 
@@ -49,6 +50,15 @@ export interface TrackVitalsConfig {
 }
 
 /**
+ * The absolute `url` and the `path` the API requires. A vital reported outside the browser can
+ * carry a relative url, only one of the two, or neither.
+ */
+function vitalLocation(vital: WebVitalPayload): { path: string; url: string } {
+  const url = toAbsoluteUrl(vital.url || vital.path || '/');
+  return { path: vital.path || URL.parse(url)?.pathname || '/', url };
+}
+
+/**
  * Track a Web Vital metric from server side (e.g., from an API route that receives client vitals)
  *
  * @example
@@ -84,6 +94,8 @@ export async function trackServerVital(
 
   const payload = {
     websiteId,
+    eventId: generateUuid(),
+    timestamp: new Date().toISOString(),
     sessionId,
     visitorId,
     metricName: vital.metric,
@@ -93,8 +105,7 @@ export async function trackServerVital(
     id: vital.id,
     navigationType: vital.navigationType,
     attribution: vital.attribution,
-    url: vital.url,
-    path: vital.path,
+    ...vitalLocation(vital),
     // Add deployment info if available
     deployId: deployment.deployId,
   };
@@ -144,13 +155,14 @@ export async function trackServerVitalsBatch(
       attribution: v.attribution,
       delta: v.delta,
       deployId: deployment.deployId,
+      eventId: generateUuid(),
       id: v.id,
       metricName: v.metric,
       metricValue: v.value,
       navigationType: v.navigationType,
-      path: v.path,
       rating: v.rating,
-      url: v.url,
+      timestamp: new Date().toISOString(),
+      ...vitalLocation(v),
     })),
   };
 
