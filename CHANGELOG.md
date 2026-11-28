@@ -12,6 +12,11 @@
   a `url` or a `path`, was rejected too. `url` is now made absolute the way `trackServerEvent`
   does, and a missing `path` is taken from the `url`, else `/`.
 
+### Changed
+
+- Requires `@entrolytics/shared` 3.2.2.
+- `@trpc/client`, `@trpc/next` and `@trpc/react-query` 11.32.2.
+
 ## [3.0.4] - 2026-11-28
 
 ### Changed
