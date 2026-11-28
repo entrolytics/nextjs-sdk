@@ -1,3 +1,4 @@
+import { API_ROUTES } from '@entrolytics/shared';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
 import { trackServerVital, trackServerVitalsBatch } from './vitals';
@@ -31,7 +32,7 @@ afterEach(() => {
 });
 
 describe('server-side Web Vitals', () => {
-  it('sends every field /api/collect/vitals requires', async () => {
+  it('sends every field the vitals route requires', async () => {
     const calls = recordFetch();
 
     const result = await trackServerVital(config, {
@@ -44,7 +45,7 @@ describe('server-side Web Vitals', () => {
 
     expect(result).toEqual({ ok: true });
     const [call] = calls;
-    expect(call?.url).toBe('https://api.example.test/api/collect/vitals');
+    expect(call?.url).toBe(`https://api.example.test${API_ROUTES.collectVitals}`);
     expect(call?.body.websiteId).toBe(websiteId);
     expect(call?.body.eventId).toMatch(uuid);
     expect(call?.body.sessionId).toMatch(uuid);
@@ -79,7 +80,7 @@ describe('server-side Web Vitals', () => {
     expect(calls[0]?.body.eventId).not.toBe(calls[1]?.body.eventId);
   });
 
-  it('sends every field /api/collect/vitals/batch requires', async () => {
+  it('sends every field the vitals batch route requires', async () => {
     const calls = recordFetch();
 
     const result = await trackServerVitalsBatch(config, [
@@ -95,7 +96,7 @@ describe('server-side Web Vitals', () => {
 
     expect(result).toEqual({ ok: true });
     const [call] = calls;
-    expect(call?.url).toBe('https://api.example.test/api/collect/vitals/batch');
+    expect(call?.url).toBe(`https://api.example.test${API_ROUTES.collectVitalsBatch}`);
     expect(call?.body.websiteId).toBe(websiteId);
     expect(call?.body.sessionId).toMatch(uuid);
     expect(call?.body.visitorId).toMatch(uuid);
