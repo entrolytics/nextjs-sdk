@@ -76,9 +76,8 @@
     "dev": "tsdown --watch",
     "lint": "oxlint --fix . && oxfmt --write .",
     "lint:check": "oxlint . && oxfmt --check .",
-    "lint:fix-unsafe": "oxlint -f stylish --import-plugin --type-aware --type-check --vitest-plugin --fix --fix-suggestions --fix-dangerously src/",
+    "lint:fix-unsafe": "oxlint -f stylish --import-plugin --type-aware --type-check --fix --fix-suggestions --fix-dangerously src/",
     "prepublishOnly": "npm run build",
-    "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
@@ -99,8 +98,7 @@
     "react": "latest",
     "react-dom": "latest",
     "tsdown": "^0.23.7",
-    "typescript": "next",
-    "vitest": "^5.1.2"
+    "typescript": "next"
   },
   "peerDependencies": {
     "next": ">=16.0.0",

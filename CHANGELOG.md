@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Removed
+
+- Automated test suite and test tooling.
+
 ## [3.0.6] - 2026-11-28
 
 ### Bug Fixes

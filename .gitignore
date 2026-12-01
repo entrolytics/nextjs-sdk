@@ -21,9 +21,6 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# Testing
-coverage/
-
 # Environment
 .env
 .env.local
