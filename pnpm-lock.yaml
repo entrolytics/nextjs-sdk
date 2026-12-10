@@ -186,11 +186,11 @@ importers:
   .:
     dependencies:
       '@entrolytics/shared':
-        specifier: ^3.2.2
-        version: 3.2.2
+        specifier: ^3.2.4
+        version: 3.2.4
       '@entrolytics/trpc-client':
-        specifier: ^4.0.2
-        version: 4.0.2(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)
+        specifier: ^4.0.3
+        version: 4.0.3(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)
       '@tanstack/react-query':
         specifier: ^5.108.7
         version: 5.108.7(@types/react@19.3.3)(react@19.3.1)
@@ -244,20 +244,20 @@ packages:
   '@emnapi/runtime@1.11.3':
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
 
-  '@entrolytics/api-types@7.1.0':
-    resolution: {integrity: sha512-GzX9ci5C02ki23WULpOvnhlCYjORpryT+S+THFLdyE/StuDYdpyJqp1HCmK9/EAKgxZ9go3bS7WHzItfkBbVTw==}
+  '@entrolytics/api-types@7.2.0':
+    resolution: {integrity: sha512-u+wskI0TUNxMF/fuDFXUUhUHM013OmUTrDCt7F58xYQmTna0lFiCn4iiiaSA7eAs10Hj2WTuGxOuuUCZYcZFRQ==}
 
-  '@entrolytics/config@5.1.0':
-    resolution: {integrity: sha512-HQMX6lC7RugtbyNLz3kDV6lYl9KR7IiG7VxfLqmdbB8pWmrJQDDWD6TIdVUidHHN2nPJ689YJz43FqlfQaa7vA==}
+  '@entrolytics/config@5.2.0':
+    resolution: {integrity: sha512-x9QYNY4aSl7+E+6ymy0zd0juQjaib+pnlzYkedGmmate6vXvNfWMIwCgD+JhpzoITon+ostA9kf0E48PmEQfoQ==}
 
-  '@entrolytics/protocol@4.1.0':
-    resolution: {integrity: sha512-qTaqvI7cqiXl7ts+q/6Q7wJ3RqLThYYEjLEi3YgXmmWA/YSAe8+U0DYtrBI8MQd/93YS+dDW8oFqx0TRyrGzMA==}
+  '@entrolytics/protocol@4.1.1':
+    resolution: {integrity: sha512-XhhDwzyE/2vH20SrQwRofwIjuEsyKqnjv2P0apJcZ6HnceLZCNvvXHzSfnzJ1fLVAU3u96SXS399KGzSYABENw==}
 
-  '@entrolytics/shared@3.2.2':
-    resolution: {integrity: sha512-+V0EgIAuIaMLnjU6LHuu7fJuGX0M/Q/BaGhfF72BRQBnpon7+/1bXVFMhscqgX9WXre9Vh9dbvEBG84A98VLJA==}
+  '@entrolytics/shared@3.2.4':
+    resolution: {integrity: sha512-7+Arx59Mvl1g1eVr/cUGFLX5z93EXE2pN0NogDjuAGOEDGGx4D30O7QvhZYFRbY5jCZy9R+D6SM4pDO7OEgogQ==}
 
-  '@entrolytics/trpc-client@4.0.2':
-    resolution: {integrity: sha512-EQGNEDXdlIfwTCPdp/uyEzDbs5c+gwAgLb9hARzn9U5/Kv76B6TvOSBi/gZFHHQ5V+Wwr06r0ZngaFYNQOCGJg==}
+  '@entrolytics/trpc-client@4.0.3':
+    resolution: {integrity: sha512-/SmlQ0gHQV93IijPmyIsfhiCjaxN02+JNmisnpKQU/y/EWcO/8SISBwOcL+XDNpPLV/mVqQyhYtCQ/goR3gWRg==}
 
   '@fastify/ajv-compiler@4.0.9':
     resolution: {integrity: sha512-r7l+tGli5qCwRda9RUxpm97PweKFAQQtSNjqSPaArN6Jhz0iEm1K1Gd+e07WeccEqZtR3UpYS3sQ4kA4U0UBrQ==}
@@ -1502,10 +1502,10 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@entrolytics/api-types@7.1.0(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)':
+  '@entrolytics/api-types@7.2.0(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)':
     dependencies:
-      '@entrolytics/config': 5.1.0
-      '@entrolytics/protocol': 4.1.0
+      '@entrolytics/config': 5.2.0
+      '@entrolytics/protocol': 4.1.1
       '@trpc/server': 11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)
       fastify: 6.0.0-alpha.6
       zod: 4.6.7
@@ -1516,20 +1516,20 @@ snapshots:
       - next
       - typescript
 
-  '@entrolytics/config@5.1.0':
+  '@entrolytics/config@5.2.0':
     dependencies:
       zod: 4.6.7
 
-  '@entrolytics/protocol@4.1.0':
+  '@entrolytics/protocol@4.1.1':
     dependencies:
       zod: 4.6.7
 
-  '@entrolytics/shared@3.2.2': {}
+  '@entrolytics/shared@3.2.4': {}
 
-  '@entrolytics/trpc-client@4.0.2(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)':
+  '@entrolytics/trpc-client@4.0.3(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)':
     dependencies:
-      '@entrolytics/api-types': 7.1.0(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)
-      '@entrolytics/shared': 3.2.2
+      '@entrolytics/api-types': 7.2.0(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)
+      '@entrolytics/shared': 3.2.4
       '@trpc/client': 11.36.9(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1))(typescript@7.2.0-dev.20261210.1)
       '@trpc/server': 11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)
       superjson: 2.2.7

@@ -81,8 +81,8 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@entrolytics/shared": "^3.2.2",
-    "@entrolytics/trpc-client": "^4.0.2",
+    "@entrolytics/shared": "^3.2.4",
+    "@entrolytics/trpc-client": "^4.0.3",
     "@tanstack/react-query": "^5.108.7",
     "@trpc/client": "^11.36.9",
     "@trpc/next": "^11.36.9",
