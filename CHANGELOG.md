@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [3.0.7] - 2026-12-10
+
 ### Changed
 
 - Dependencies updated to their latest releases; built and released with pnpm 12.29.0.
@@ -65,7 +67,8 @@
   `daily` for the id derived from the request's IP address and user agent; it is left out for a
   random id. Tracker payloads forwarded by `createProxyHandler` are unchanged.
 
-[Unreleased]: https://github.com/entrolytics/nextjs-sdk/compare/v3.0.6...HEAD
+[Unreleased]: https://github.com/entrolytics/nextjs-sdk/compare/v3.0.7...HEAD
+[3.0.7]: https://github.com/entrolytics/nextjs-sdk/compare/v3.0.6...v3.0.7
 [3.0.6]: https://github.com/entrolytics/nextjs-sdk/compare/v3.0.5...v3.0.6
 [3.0.5]: https://github.com/entrolytics/nextjs-sdk/compare/v3.0.4...v3.0.5
 [3.0.4]: https://github.com/entrolytics/nextjs-sdk/compare/v3.0.3...v3.0.4
