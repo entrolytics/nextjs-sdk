@@ -190,19 +190,19 @@ importers:
         version: 3.2.4
       '@entrolytics/trpc-client':
         specifier: ^4.0.3
-        version: 4.0.3(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)
+        version: 4.0.3(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1)
       '@tanstack/react-query':
         specifier: ^5.108.7
         version: 5.108.7(@types/react@19.3.3)(react@19.3.1)
       '@trpc/client':
         specifier: ^11.36.9
-        version: 11.36.9(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1))(typescript@7.2.0-dev.20261210.1)
+        version: 11.36.15(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1))(typescript@7.2.0-dev.20261213.1)
       '@trpc/next':
         specifier: ^11.36.9
-        version: 11.36.9(8b95572b5b9bdbf5a34eb85b07be4f00)
+        version: 11.36.15(c27905ab61628703fdf73de0f47b6f4e)
       '@trpc/react-query':
         specifier: ^11.36.9
-        version: 11.36.9(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.9(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1))(typescript@7.2.0-dev.20261210.1))(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1))(react@19.3.1)(typescript@7.2.0-dev.20261210.1)
+        version: 11.36.14(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.15(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1))(typescript@7.2.0-dev.20261213.1))(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1))(react@19.3.1)(typescript@7.2.0-dev.20261213.1)
     devDependencies:
       '@types/node':
         specifier: ^26.6.12
@@ -230,10 +230,10 @@ importers:
         version: 19.3.1(react@19.3.1)
       tsdown:
         specifier: ^0.23.10
-        version: 0.23.10(typescript@7.2.0-dev.20261210.1)
+        version: 0.23.10(typescript@7.2.0-dev.20261213.1)
       typescript:
         specifier: next
-        version: 7.2.0-dev.20261210.1
+        version: 7.2.0-dev.20261213.1
     optionalDependencies:
       web-vitals:
         specifier: ^6.2.3
@@ -936,19 +936,19 @@ packages:
       '@types/react':
         optional: true
 
-  '@trpc/client@11.36.9':
-    resolution: {integrity: sha512-nt+1L0PgIqrR3D6G0ZPOKMNFMIxJCvW2MUTttN3cfsi5mSLcqHtZrLhTUnO5JfPJNL2ZjyHwGtQhQDInkyiOiA==}
+  '@trpc/client@11.36.15':
+    resolution: {integrity: sha512-2vtexava9PsC7GM/G7QXjDeSFnOxTD+tzJ6oSPw96TKyoyatO6mkvRsvNkVWCvQwuTZt03CZUY1eDaokTga33A==}
     peerDependencies:
-      '@trpc/server': 11.36.9
+      '@trpc/server': 11.36.15
       typescript: '>=5.7.2'
 
-  '@trpc/next@11.36.9':
-    resolution: {integrity: sha512-Ou2+J0iKEf7z66Sv3nbbtURgYGKBNS8pYXKCcCjVvxb44kOOrIst/gaD3Bd0Iv10adrrl7aWkVqj2vlTs5Znww==}
+  '@trpc/next@11.36.15':
+    resolution: {integrity: sha512-dzntpQo0DAlUg1k5znlrkBodAeZYKja+6yVBXd8dz2n1c6Ki2gp921Wq1BvnMf+YXmZa1ia0aMCmyPPK4L1tjw==}
     peerDependencies:
       '@tanstack/react-query': ^5.59.15
-      '@trpc/client': 11.36.9
-      '@trpc/react-query': 11.36.9
-      '@trpc/server': 11.36.9
+      '@trpc/client': 11.36.15
+      '@trpc/react-query': 11.36.15
+      '@trpc/server': 11.36.15
       next: '*'
       react: '>=16.8.0'
       react-dom: '>=16.8.0'
@@ -959,13 +959,13 @@ packages:
       '@trpc/react-query':
         optional: true
 
-  '@trpc/react-query@11.36.9':
-    resolution: {integrity: sha512-7ZcpuIe9LEjX1/Y71/loygUXx/LRVBdbHMCb/3FTUyMCQwasCCBV5bvOITNge71obj6EzDe2XX0GSc9CUBOE6Q==}
+  '@trpc/react-query@11.36.14':
+    resolution: {integrity: sha512-sbNxI800fAFEdgvUaNdKslowS51ii0/o0y4CYRrZTTXZpqhshxc6V6TThdWffC3CjpejJ8JgzPuS8Py9sGfVZA==}
     deprecated: '@trpc/react-query only gets bug fixes and will be removed in the next major version of tRPC. Use @trpc/tanstack-react-query instead: https://trpc.io/docs/client/tanstack-react-query/migrating'
     peerDependencies:
       '@tanstack/react-query': ^5.80.3
-      '@trpc/client': 11.36.9
-      '@trpc/server': 11.36.9
+      '@trpc/client': 11.36.14
+      '@trpc/server': 11.36.14
       react: '>=18.2.0'
       typescript: '>=5.7.2'
 
@@ -1001,44 +1001,44 @@ packages:
   '@types/react@19.3.3':
     resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
 
-  '@typescript/typescript-darwin-arm64@7.2.0-dev.20261210.1':
-    resolution: {integrity: sha512-2Yo1ES1ZbmKo5QS9AUrEniGHA8hgwXo9lZyWvu3YjNoz69Pv78XNbMFMdy3IgPCbkXYuQA7OOcfyyxQpFJ/8Jw==}
+  '@typescript/typescript-darwin-arm64@7.2.0-dev.20261213.1':
+    resolution: {integrity: sha512-SDil6hE+1TsBAqIN+4EnMEfTeXkUaegFfzPossnxz2LiLYe/K/RnMEQKAhySimyoR3rsU0Nt1fxPLdUU/yUtFg==}
     engines: {node: '>=16.20.0'}
     cpu: [arm64]
     os: [darwin]
 
-  '@typescript/typescript-darwin-x64@7.2.0-dev.20261210.1':
-    resolution: {integrity: sha512-agbeWrF7hYh7xTpe+av2BKQeLKTdUOQNQF3jvYc07JPAJxwdn8PppdZpkiMJR0BRJ+yF8nNDRznmzHO8udOJZQ==}
+  '@typescript/typescript-darwin-x64@7.2.0-dev.20261213.1':
+    resolution: {integrity: sha512-n92ojThicekMYuv2Csrly1kXmjsMYiFTgAk0lbx/0A4k1qNRfBvTtXT4JFwAjIjWp8SBV9X1hOV8Au2n9FsPRQ==}
     engines: {node: '>=16.20.0'}
     cpu: [x64]
     os: [darwin]
 
-  '@typescript/typescript-linux-arm64@7.2.0-dev.20261210.1':
-    resolution: {integrity: sha512-Zl8a30B8tlXfajTME1c2PC9hEoBnE5oKm0lkVMoiQTvfCQ1i3SFZ2W2n/zDFiTdhWic9bT43AjIjaMplX8l3bg==}
+  '@typescript/typescript-linux-arm64@7.2.0-dev.20261213.1':
+    resolution: {integrity: sha512-qb2IXMzo2wbtTmeed7BxvDNS2k8Ocp6yqcD+cZ4x4tFRGazB7W9HlUXveTIDeCAJIldcSswRSWbxxY26EwEUJA==}
     engines: {node: '>=16.20.0'}
     cpu: [arm64]
     os: [linux]
 
-  '@typescript/typescript-linux-arm@7.2.0-dev.20261210.1':
-    resolution: {integrity: sha512-swL5KPgR8mH6YU7XJuHALxkGE8UNboI8+/ARYaF2xhwHvArfrdxyI/pGo9iqLLlo8x/e35cW+NLLFXiGUze05w==}
+  '@typescript/typescript-linux-arm@7.2.0-dev.20261213.1':
+    resolution: {integrity: sha512-Kz/N0ZJuhnZjy0lXef/Pd85f37B9mS5odADt+Or8E/XbXiBBwGuqOfVl/4pGSj2mxdh/1sb07ptWualHCc7qZA==}
     engines: {node: '>=16.20.0'}
     cpu: [arm]
     os: [linux]
 
-  '@typescript/typescript-linux-x64@7.2.0-dev.20261210.1':
-    resolution: {integrity: sha512-Mvj1kVj0Ln2+5Caj7BVjfl3rdLpK84jJ2XP/8qfEPIl+SfVQtT2RjG6FW8WnPSmNSMhJRrEGYIaxLW3ZvHsS0w==}
+  '@typescript/typescript-linux-x64@7.2.0-dev.20261213.1':
+    resolution: {integrity: sha512-b/YOPRMz6aroczRGrQ+nWbEySiBnN3iud4wipqsW6xITE904mI9mZLe21Z63iNbpAU92M6lX8y3n+pmd5rF16w==}
     engines: {node: '>=16.20.0'}
     cpu: [x64]
     os: [linux]
 
-  '@typescript/typescript-win32-arm64@7.2.0-dev.20261210.1':
-    resolution: {integrity: sha512-jT0PxihYJyiXPfOZzcYRqJmb9VJ8DmIIKQAlgopMFs7VWxJGYDFYoOidKs3vKTBq4ACpxYZFj9ou/a4lubb7Qg==}
+  '@typescript/typescript-win32-arm64@7.2.0-dev.20261213.1':
+    resolution: {integrity: sha512-3DSO7iqQgSpc1SxOUiOb8i7yz6DB4FL41XkeAsjvbnSdyt2QPyxKgdeVt9rCTjEz+ghY/cxYmH7wDhyJt494Rw==}
     engines: {node: '>=16.20.0'}
     cpu: [arm64]
     os: [win32]
 
-  '@typescript/typescript-win32-x64@7.2.0-dev.20261210.1':
-    resolution: {integrity: sha512-O6AW1ZBX84hrLP+nOybxsWkI7Ab4zpEDNGuErxVIEj7eO9R64tchyxoNW33yoq7ZTjqNyotjVU6L51esODi4Uw==}
+  '@typescript/typescript-win32-x64@7.2.0-dev.20261213.1':
+    resolution: {integrity: sha512-UYbrr4+wNNcZ9wM1QFO2AWvurlVwLVIQSW+MZflutw9LePOkbelHYdc1ZhyiqoBTEl1CiFuyDW2Px/NS577Nzg==}
     engines: {node: '>=16.20.0'}
     cpu: [x64]
     os: [win32]
@@ -1465,8 +1465,8 @@ packages:
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
-  typescript@7.2.0-dev.20261210.1:
-    resolution: {integrity: sha512-xTSq0fR/i8JAoTKF4AS5CDdjTpiI5vDiD2Z7baCmEFVLM5lOXljS13bjKEk3Km96zfYUdHO8FQj8wC5mYaQFpA==}
+  typescript@7.2.0-dev.20261213.1:
+    resolution: {integrity: sha512-bOYh8cngWt73bas9zE62uTOW+ikcnT18itWDvRQVoqidk18cRaAXUzMDiD1Wqvh0bTzfgiS/U0GUtY+BwJ4nwQ==}
     engines: {node: '>=16.20.0'}
     hasBin: true
 
@@ -1502,11 +1502,11 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@entrolytics/api-types@7.2.0(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)':
+  '@entrolytics/api-types@7.2.0(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1)':
     dependencies:
       '@entrolytics/config': 5.2.0
       '@entrolytics/protocol': 4.1.1
-      '@trpc/server': 11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)
+      '@trpc/server': 11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1)
       fastify: 6.0.0-alpha.6
       zod: 4.6.7
     transitivePeerDependencies:
@@ -1526,12 +1526,12 @@ snapshots:
 
   '@entrolytics/shared@3.2.4': {}
 
-  '@entrolytics/trpc-client@4.0.3(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)':
+  '@entrolytics/trpc-client@4.0.3(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1)':
     dependencies:
-      '@entrolytics/api-types': 7.2.0(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)
+      '@entrolytics/api-types': 7.2.0(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1)
       '@entrolytics/shared': 3.2.4
-      '@trpc/client': 11.36.9(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1))(typescript@7.2.0-dev.20261210.1)
-      '@trpc/server': 11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)
+      '@trpc/client': 11.36.15(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1))(typescript@7.2.0-dev.20261213.1)
+      '@trpc/server': 11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1)
       superjson: 2.2.7
     transitivePeerDependencies:
       - '@types/aws-lambda'
@@ -1931,34 +1931,34 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.3
 
-  '@trpc/client@11.36.9(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1))(typescript@7.2.0-dev.20261210.1)':
+  '@trpc/client@11.36.15(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1))(typescript@7.2.0-dev.20261213.1)':
     dependencies:
-      '@trpc/server': 11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)
-      typescript: 7.2.0-dev.20261210.1
+      '@trpc/server': 11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1)
+      typescript: 7.2.0-dev.20261213.1
 
-  '@trpc/next@11.36.9(8b95572b5b9bdbf5a34eb85b07be4f00)':
+  '@trpc/next@11.36.15(c27905ab61628703fdf73de0f47b6f4e)':
     dependencies:
-      '@trpc/client': 11.36.9(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1))(typescript@7.2.0-dev.20261210.1)
-      '@trpc/server': 11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)
+      '@trpc/client': 11.36.15(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1))(typescript@7.2.0-dev.20261213.1)
+      '@trpc/server': 11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1)
       next: 16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      typescript: 7.2.0-dev.20261210.1
+      typescript: 7.2.0-dev.20261213.1
     optionalDependencies:
       '@tanstack/react-query': 5.108.7(@types/react@19.3.3)(react@19.3.1)
-      '@trpc/react-query': 11.36.9(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.9(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1))(typescript@7.2.0-dev.20261210.1))(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1))(react@19.3.1)(typescript@7.2.0-dev.20261210.1)
+      '@trpc/react-query': 11.36.14(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.15(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1))(typescript@7.2.0-dev.20261213.1))(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1))(react@19.3.1)(typescript@7.2.0-dev.20261213.1)
 
-  '@trpc/react-query@11.36.9(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.9(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1))(typescript@7.2.0-dev.20261210.1))(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1))(react@19.3.1)(typescript@7.2.0-dev.20261210.1)':
+  '@trpc/react-query@11.36.14(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.15(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1))(typescript@7.2.0-dev.20261213.1))(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1))(react@19.3.1)(typescript@7.2.0-dev.20261213.1)':
     dependencies:
       '@tanstack/react-query': 5.108.7(@types/react@19.3.3)(react@19.3.1)
-      '@trpc/client': 11.36.9(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1))(typescript@7.2.0-dev.20261210.1)
-      '@trpc/server': 11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)
+      '@trpc/client': 11.36.15(@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1))(typescript@7.2.0-dev.20261213.1)
+      '@trpc/server': 11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1)
       react: 19.3.1
-      typescript: 7.2.0-dev.20261210.1
+      typescript: 7.2.0-dev.20261213.1
 
-  '@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261210.1)':
+  '@trpc/server@11.36.9(fastify@6.0.0-alpha.6)(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.2.0-dev.20261213.1)':
     dependencies:
-      typescript: 7.2.0-dev.20261210.1
+      typescript: 7.2.0-dev.20261213.1
     optionalDependencies:
       fastify: 6.0.0-alpha.6
       next: 16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -1975,25 +1975,25 @@ snapshots:
     dependencies:
       csstype: 3.2.4
 
-  '@typescript/typescript-darwin-arm64@7.2.0-dev.20261210.1':
+  '@typescript/typescript-darwin-arm64@7.2.0-dev.20261213.1':
     optional: true
 
-  '@typescript/typescript-darwin-x64@7.2.0-dev.20261210.1':
+  '@typescript/typescript-darwin-x64@7.2.0-dev.20261213.1':
     optional: true
 
-  '@typescript/typescript-linux-arm64@7.2.0-dev.20261210.1':
+  '@typescript/typescript-linux-arm64@7.2.0-dev.20261213.1':
     optional: true
 
-  '@typescript/typescript-linux-arm@7.2.0-dev.20261210.1':
+  '@typescript/typescript-linux-arm@7.2.0-dev.20261213.1':
     optional: true
 
-  '@typescript/typescript-linux-x64@7.2.0-dev.20261210.1':
+  '@typescript/typescript-linux-x64@7.2.0-dev.20261213.1':
     optional: true
 
-  '@typescript/typescript-win32-arm64@7.2.0-dev.20261210.1':
+  '@typescript/typescript-win32-arm64@7.2.0-dev.20261213.1':
     optional: true
 
-  '@typescript/typescript-win32-x64@7.2.0-dev.20261210.1':
+  '@typescript/typescript-win32-x64@7.2.0-dev.20261213.1':
     optional: true
 
   '@yuku-toolchain/darwin-arm64@0.30.1':
@@ -2267,14 +2267,14 @@ snapshots:
 
   rfdc@1.4.1: {}
 
-  rolldown-plugin-dts@0.31.0(rolldown@1.5.0)(typescript@7.2.0-dev.20261210.1):
+  rolldown-plugin-dts@0.31.0(rolldown@1.5.0)(typescript@7.2.0-dev.20261213.1):
     dependencies:
       get-tsconfig: 5.0.0-beta.7
       obug: 3.0.0
       rolldown: 1.5.0
       yuku: 0.30.1
     optionalDependencies:
-      typescript: 7.2.0-dev.20261210.1
+      typescript: 7.2.0-dev.20261213.1
     transitivePeerDependencies:
       - '@yuku-toolchain/wasm'
 
@@ -2382,7 +2382,7 @@ snapshots:
 
   toad-cache@3.7.4: {}
 
-  tsdown@0.23.10(typescript@7.2.0-dev.20261210.1):
+  tsdown@0.23.10(typescript@7.2.0-dev.20261213.1):
     dependencies:
       cac: 7.1.1
       defu: 6.1.7
@@ -2392,14 +2392,14 @@ snapshots:
       obug: 3.0.0
       picomatch: 4.0.7
       rolldown: 1.5.0
-      rolldown-plugin-dts: 0.31.0(rolldown@1.5.0)(typescript@7.2.0-dev.20261210.1)
+      rolldown-plugin-dts: 0.31.0(rolldown@1.5.0)(typescript@7.2.0-dev.20261213.1)
       tinyexec: 1.5.1
       tinyglobby: 0.2.17
       tinyps: 0.5.2
       unconfig-core: 7.5.0
       verkit: 0.5.0
     optionalDependencies:
-      typescript: 7.2.0-dev.20261210.1
+      typescript: 7.2.0-dev.20261213.1
     transitivePeerDependencies:
       - '@volar/typescript'
       - '@vue/language-core'
@@ -2410,15 +2410,15 @@ snapshots:
   tslib@2.9.1:
     optional: true
 
-  typescript@7.2.0-dev.20261210.1:
+  typescript@7.2.0-dev.20261213.1:
     optionalDependencies:
-      '@typescript/typescript-darwin-arm64': 7.2.0-dev.20261210.1
-      '@typescript/typescript-darwin-x64': 7.2.0-dev.20261210.1
-      '@typescript/typescript-linux-arm': 7.2.0-dev.20261210.1
-      '@typescript/typescript-linux-arm64': 7.2.0-dev.20261210.1
-      '@typescript/typescript-linux-x64': 7.2.0-dev.20261210.1
-      '@typescript/typescript-win32-arm64': 7.2.0-dev.20261210.1
-      '@typescript/typescript-win32-x64': 7.2.0-dev.20261210.1
+      '@typescript/typescript-darwin-arm64': 7.2.0-dev.20261213.1
+      '@typescript/typescript-darwin-x64': 7.2.0-dev.20261213.1
+      '@typescript/typescript-linux-arm': 7.2.0-dev.20261213.1
+      '@typescript/typescript-linux-arm64': 7.2.0-dev.20261213.1
+      '@typescript/typescript-linux-x64': 7.2.0-dev.20261213.1
+      '@typescript/typescript-win32-arm64': 7.2.0-dev.20261213.1
+      '@typescript/typescript-win32-x64': 7.2.0-dev.20261213.1
 
   unconfig-core@7.5.0:
     dependencies:
