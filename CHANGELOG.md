@@ -2,6 +2,17 @@
 
 ## [Unreleased]
 
+## [3.0.8] - 2026-12-15
+
+### Removed
+
+- The unused `@entrolytics/trpc-client`, `@tanstack/react-query`, `@trpc/client`, `@trpc/next` and `@trpc/react-query` dependencies. The SDK never imported them, so installing it no longer pulls the tRPC stack (including the deprecated `@trpc/react-query`) into your app.
+
+### Changed
+
+- The `next` peer dependency now requires `>=16.5.0` (was `>=16.0.0`).
+- `engines.node` now declares Node.js 24.24.0 or newer (was 24.22.3).
+
 ## [3.0.7] - 2026-12-10
 
 ### Changed
